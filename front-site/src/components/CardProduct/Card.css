@@ -1,0 +1,22 @@
+.btn-card{
+    display: flex;
+    width: 95%;
+    align-items: center;
+    padding: 2px 4px 2px 20px;
+    margin: 20px auto;
+    color: #FFF;
+    background: #183182 0% 0% no-repeat padding-box;
+    border-radius: 40px;
+    transition: 0.7s;
+}
+.btn-card span{
+    margin-right: 20px;
+}
+.btn-card img{
+    transform: rotate(0deg);
+    transition: 0.7s;
+}
+.btn-card:hover img{
+    transform: rotate(-45deg);
+    transition: 0.7s;
+}

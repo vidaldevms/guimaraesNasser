@@ -1,0 +1,22 @@
+header .carouselHome{
+    position: relative;
+}
+header .carouselHome .text{
+    width: 100%;
+    max-width: 440px;
+    color: #FFF;
+}
+header .carouselHome .text h1{
+    font: normal 50px/58px Cal Sans;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+header .carouselHome .text h2{
+    font: lighter 18px/32px Golos Text;
+    letter-spacing: 0px;
+    color: #FFF;
+    margin-bottom: 20px;
+}
+header .carouselHome .imageCarousel{
+    margin-right: -17%;
+}

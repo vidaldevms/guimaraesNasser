@@ -1,0 +1,78 @@
+.title h2 {
+    font-size: 36px;
+}
+
+/* Estilo da linha do tempo */
+.timeline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding-bottom: 50px;
+}
+
+.timeline-item {
+    text-align: center;
+    width: 18%;
+    background-color: #2f4f6d;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.timeline-item .icon {
+    margin-bottom: 15px;
+}
+
+.timeline-item .icon img {
+    width: 50px;
+    height: 50px;
+}
+
+.timeline-item h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.timeline-item p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #ccc;
+}
+
+.timeline-item button {
+    background-color: #1a73e8;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.timeline-item button:hover {
+    background-color: #155a8a;
+}
+
+/* Linha de conexão */
+.timeline:before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background-color: #fff;
+    z-index: -1;
+}
+
+@media (max-width: 768px) {
+    .timeline {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .timeline-item {
+        width: 80%;
+        margin-bottom: 20px;
+    }
+}

@@ -1,0 +1,106 @@
+
+.secundary-pages .resume {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-bottom: 80px;
+}
+
+.secundary-pages .resume h2 {
+    font-size: 42px;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+.secundary-pages .resume h2 span {
+    color: #0b5ed7;
+}
+
+.secundary-pages .resume p {
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+/* BENEFÍCIOS */
+.secundary-pages .benefits h2 {
+    font-size: 36px;
+    color: #0b5ed7;
+    margin-bottom: 30px;
+}
+
+.secundary-pages .benefits-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.secundary-pages .benefits ul {
+    list-style: disc;
+    padding-left: 20px;
+}
+
+.secundary-pages .benefits li {
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: #59585D;
+}
+
+
+
+/* CONTEÚDO */
+.secundary-pages .content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+.secundary-pages .text-area h2 {
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.secundary-pages .text-area p {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+    color: #dce3ff;
+}
+
+/* ONDAS */
+.secundary-pages .waves {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 40%;
+    height: 50%;
+}
+
+.secundary-pages .waves svg {
+    width: 100%;
+    height: 100%;
+    fill: #ffffff;
+}
+
+/* BOTÃO WHATSAPP */
+.secundary-pages .whatsapp {
+    position: absolute;
+    bottom: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #25d366;
+    color: #fff;
+    padding: 14px 26px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+.secundary-pages .whatsapp i {
+    font-size: 18px;
+}
