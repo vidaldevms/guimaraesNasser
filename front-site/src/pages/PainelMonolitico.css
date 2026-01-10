@@ -127,6 +127,15 @@
 
 
 /* Seção principal */
+.secundary-pages .aplication{
+    padding: 150px 0;
+}
+.secundary-pages .aplication h2{
+    text-align: center;
+    font: normal normal normal 44px/99px Cal Sans;
+    letter-spacing: 1.76px;
+    color: #1C1C1D;
+}
 .secundary-pages .indicated {
     display: flex;
     justify-content: space-between;
@@ -223,7 +232,22 @@ ul {
 }
 
 /* HERO */
-
+.secundary-pages .hero{
+    padding: 100px 0;
+    position: relative;
+    background: url('../assets/bgComparative.png') no-repeat bottom;
+    background-size: 100%;
+}
+.secundary-pages .hero::before{
+    content: '';
+    position: absolute;
+    width: 669px;
+    height: 232px;
+    right: 10%;
+    top: -10%;
+    background: url('../assets/marca.png') no-repeat center/cover;
+    
+}
 .secundary-pages .title-group {
   justify-content: center;
   color: #000;
@@ -248,6 +272,7 @@ ul {
 /* Métricas */
 .secundary-pages .metrics {
   margin-top: 60px;
+  padding-bottom: 80px;
   text-align: center;
 }
 
@@ -274,4 +299,62 @@ ul {
   font: normal normal bold 16px/25px Golos Text;
   letter-spacing: 0px;
   color: #59585D;
+}
+.benefits-group{
+    border-top: 1px solid #CCC;
+    padding: 80px 0;
+}
+.benefits-group h2{
+    text-align: left;
+    font: normal normal normal 60px/70px Cal Sans;
+    letter-spacing: 2.4px;
+    color: #0057E1;
+}
+.benefits-group .benefits-list-group{
+    margin-top: 35px;
+}
+.benefits-group .benefits-list li{
+    text-align: left;
+    font: normal normal normal 16px/32px Golos Text;
+    letter-spacing: 0px;
+    color: #59585D;
+}
+.comparative .item{
+    padding: 45px 90px 120px 90px;
+    border: 2px solid #183182;
+    border-radius: 40px 0 0 40px;
+}
+.comparative .item:nth-child(3){
+    border-radius: 0 40px 40px 0;
+}
+.comparative .item h2{
+    text-align: center;
+    font: normal normal normal 35px/30px Cal Sans;
+    letter-spacing: 1.4px;
+    color: #183182;
+    margin-bottom: 40px;
+}
+.comparative .vs{
+    position: absolute;
+    left: 44%;
+    bottom: 30%;
+    border: 2px solid #183182;
+    width: 175px;
+    height: 175px;
+    border-radius: 100px;
+    align-content: center;
+    background: #FFF;
+}
+.comparative .vs h3{
+    text-align: center;
+    font: normal normal normal 98px/69px Cal Sans;
+    letter-spacing: 3.92px;
+    color: #183182;
+    vertical-align: middle;
+}
+.comparative .item ul li{
+    text-align: left;
+    font: normal normal normal 14px/32px Golos Text;
+    letter-spacing: 0px;
+    color: #59585D;
 }

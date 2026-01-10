@@ -5,12 +5,12 @@ function Calculator(){
     return(
         <section className="calculator">
             <div className="container">
-                <div className="grid grid-cols-6 items-center ">
-                    <div className="text-box col-start-1 col-end-3">
-                        <h2><span>Economia real</span> ao longo do tempo</h2>
+                <div className="grid grid-cols-2 gap-8 items-center ">
+                    <div className="text-box">
+                        <h2><span>Economia real</span><br /> ao longo do tempo</h2>
                         <p>Mesmo com investimento inicial maior, o Painel Monolítico reduz custos com climatização, mão de obra, prazos e retrabalhos. A economia contínua compensa rapidamente o valor investido.</p>
                     </div>
-                    <div className="calculator-container col-start-3 col-end-6">
+                    <div className="calculator-container">
                         
                         <form class="w-full max-w-lg">
 
@@ -50,16 +50,16 @@ function Calculator(){
                                     <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 leading-tight focus:outline-none focus:bg-white focus:border-gray-500" id="grid-last-name" type="text" placeholder="Quant. Linear de Parede em metros" />
                                 </div>
                             </div>
-                            <div class="flex flex-wrap -mx-3 mb-6">
+                            <div class="flex flex-wrap -mx-3">
                                 <div class="w-full px-3">
 
                                     <input class="appearance-none block w-full bg-gray-200 text-gray-700 border border-gray-200 rounded py-3 px-4 mb-3 leading-tight focus:outline-none focus:bg-white focus:border-gray-500" id="grid-password" type="text" placeholder="Altura do pé direito em metros" />
                             
                                 </div>
                             </div>
-
-
-
+                            <div className="flex justify-end">
+                                <button>Calcular</button>
+                            </div>
 
                         </form>
                     </div>

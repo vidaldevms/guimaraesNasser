@@ -71,6 +71,9 @@ ul{
 .f-strong{
   font-weight: 700;
 }
+.mt-20{
+  margin-top: 20px;
+}
 .mr-40{
   margin-right: 40px !important;
 }
