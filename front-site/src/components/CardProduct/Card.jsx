@@ -1,5 +1,6 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
+import ViewProduct from '../../pages/ViewProduct'
 
 import './Card.css'
 import ImgCard from '../../assets/produto1.png'
@@ -20,7 +21,7 @@ function CardProduct (){
             </div>
             <img src={ImgCard} className='img-product rounded-md rounded-b-none' />
 
-            <Link to="https://wa.me/your-number" className="justify-between btn-card">
+            <Link to="/ViewProduct" className="justify-between btn-card">
                 <span className="mr-40">Saiba mais</span>
                 <img src={Arrow} alt="" />                                
             </Link>

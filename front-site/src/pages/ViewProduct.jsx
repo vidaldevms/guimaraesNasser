@@ -130,65 +130,33 @@ function ViewProduct(){
                 </div>
             </section>
             <Details />
-            <div className="container">
-                <h2 className="t-center">Produto Aplicado</h2>
-            </div>
-            <Gallery />
-            <section className="text-area">
-
+            <section className="aplication">
                 <div className="container">
-                    <div className="content">
-                        <div className="left">
-                            <h1>
-                                Lorem ipsum dolor<br />
-                                sit amet lore
-                            </h1>
-
-                            <p>
-                                Lorem ipsum dolor sit amet, consectetur sadipscing elit, sed diam nonumy
-                                eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
-                                voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
-                            </p>
-
-                            <p>
-                                Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-                                Lorem ipsum dolor sit amet, consectetur sadipscing elit.
-                            </p>
-                        </div>
-
-                        <div className="right">
-                            <p>
-                                Lorem ipsum dolor sit amet, consectetur sadipscing elit, sed diam nonumy
-                                eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam
-                                voluptua.
-                            </p>
-
-                            <p>
-                                At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd
-                                gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.
-                            </p>
-                        </div>
-                    </div>
+                    <h2 className="t-center">Produto Aplicado</h2>
                 </div>
-
+                <Gallery />
             </section>
+
             <section className="indicated">
-                <div className="container grid grid-cols-2 gap-2">
-                    <div className="text-container">
+                <div className="text-container container">
+                    <div className="container">
                         <h2>Para quem é o Painel Monolítico</h2>
-                        <ul>
-                            <li><span className="check">✔</span> Quem busca obras rápidas e eficientes</li>
-                            <li><span className="check">✔</span> Construções que exigem conforto térmico</li>
-                            <li><span className="check">✔</span> Projetos residenciais e comerciais</li>
-                            <li><span className="check">✔</span> Indústrias que dependem de ambiente controlado</li>
-                            <li><span className="check">✔</span> Arquitetos e engenheiros em busca de soluções inovadoras</li>
-                            <li><span className="check">✔</span> Empresas que querem reduzir custos de operação</li>
-                            <li><span className="check">✔</span> Obras em regiões quentes ou com grande variação térmica</li>
-                        </ul>
-                        <a href="https://wa.me/5511XXXXXXX" className="whatsapp-button" target="_blank">Orçamento Rápido Whats</a>
                     </div>
-                    <div className="image-container">
-                        <img src={ImageHero} alt="Painel Monolítico" />
+                    <div className="container grid grid-cols-2 gap-8">
+                        
+                            <p>
+                                Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed Diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor
+                            </p>                        
+
+                            <p>
+                                Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed Diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor
+                            </p>  
+                        
+                    </div>
+                    <div className="container flex items-center justify-center">
+                        <Link to="https://wa.me/your-number" class="whatsapp-button">
+                            <span className="whatsapp-icon"><img src={WhatsIcon} alt="" /></span> Orçamento Rápido Whats
+                        </Link>
                     </div>
                 </div>
             </section>

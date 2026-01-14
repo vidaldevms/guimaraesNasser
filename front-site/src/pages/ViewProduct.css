@@ -104,3 +104,9 @@
 .secundary-pages .whatsapp i {
     font-size: 18px;
 }
+.secundary-pages .indicated{
+    padding: 100px 0;
+}
+.secundary-pages .text-container p{
+    color: #FFF;
+}
